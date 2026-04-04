@@ -3,8 +3,8 @@ import { useState } from 'react'
 
 export default function Contact() {
   const [formData, setFormData] = useState({
-    name: 'apriljhondeatras',
-    email: 'apriljhondeatras@gmail.com',
+    name: '',
+    email: '',
     message: ''
   })
   const [submitted, setSubmitted] = useState(false)
@@ -143,15 +143,17 @@ export default function Contact() {
               </a>
             </div>
             
-            {/* Location */}
+          {/* Location */}
             <div className="group text-center p-12 bg-white/10 backdrop-blur-xl rounded-3xl hover:bg-white/20 transition-all duration-500 hover:scale-105 hover:shadow-2xl">
-              <div className="text-6xl mb-6 group-hover:scale-110 transition-transform duration-500">📍</div>
-              <h3 className="text-2xl font-bold mb-4">Location</h3>
-              <p className="text-xl mb-4 text-emerald-300">Buagsong, Cordova, Cebu</p>
-              <a href="#" className="text-lg font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
-                View on Map →
-              </a>
-            </div>
+            <div className="text-6xl mb-6 group-hover:scale-110 transition-transform duration-500">📍</div>
+            <h3 className="text-2xl font-bold mb-4">Location</h3>
+            <p className="text-xl mb-4 text-emerald-300">Buagsong, Cordova, Cebu</p>
+  
+          {/* Updated link to Google Maps */}
+            <a href="https://www.google.com/maps?q=Buagsong,Cordova,Cebu" target="_blank" rel="noopener noreferrer" className="text-lg font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
+            View on Map →
+            </a>
+          </div>
           </div>
         </div>
       </section>

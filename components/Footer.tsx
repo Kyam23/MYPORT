@@ -6,7 +6,7 @@ export default function Footer() {
           Let's Create Something Amazing
         </h3>
         <p className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
-          © 2024 Your Name. Built with Next.js & Tailwind CSS. All rights reserved.
+          © 2026 April Jhon E. de Atras. Built with Next.js & Tailwind CSS. All rights reserved.
         </p>
         <div className="flex justify-center space-x-6 text-2xl">
           <a href="#" className="text-gray-400 hover:text-blue-400 transition-colors">📧</a>
